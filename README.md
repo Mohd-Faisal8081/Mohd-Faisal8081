@@ -8,6 +8,7 @@ Transforming raw data into actionable insights, I specialize in data analysis an
 ![Profile Views](https://komarev.com/ghpvc/?username=Mohd-Faisal8081&color=blue)
 
 🔹 **Check out my projects**:  
+- [Apollo Hospitals Analysis] (https://github.com/Mohd-Faisal8081/Apollo-Hospitals-Analysis)
 - [E-Commerce Dashboard (Power BI)](https://github.com/Mohd-Faisal8081/E-Commerce-Dashboard)
 - [Sales Dashboard (Power BI)](https://github.com/Mohd-Faisal8081/Sales-Dashboard)
 - [Investment Analysis Dashboard (Power BI)](https://github.com/Mohd-Faisal8081/Investment-Analysis-Dashboard)
